@@ -1,0 +1,15 @@
+1) The Airport class creation, very straightforward instructions and even easier
+implementation
+
+2) The hardest part was the binary search, there are plenty of dynamic parts in the code
+that I have to keep track of as I type the code out
+
+3) Ask my learning assistants
+
+4) 9804
+
+5) Not particularly, I am already aware that binary search is far quicker
+than linear search since it is more efficient
+
+6) We can't because many airports can share the same state but not the same code, the data would
+have to change by way of making the state entries be unique as in one airpor per state

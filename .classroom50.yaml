@@ -1,0 +1,12 @@
+schema: "classroom50/repo-config/v1"
+classroom: "data-structures"
+assignment: "lab-1"
+owner:
+  username: "sadikm123"
+  id: 183776613
+  accepted_at: "2026-10-01T15:08:27Z"
+source:
+  owner: "CS-261-F26-001"
+  owner_id: 323726363
+  repo: "lab-1"
+  branch: "main"
